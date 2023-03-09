@@ -44,7 +44,7 @@
     kræver array med dataobjekter
     map array vis navn og billede med template string
 
-# HTML
+# HTML documentation
 ## html til siden
     husk at loade script med defer
     header med h1 Disney sjov
