@@ -43,6 +43,21 @@
 ## showSearchResult(array)
     kræver array med dataobjekter
     map array vis navn og billede med template string
+
+# HTML
+## html til siden
+    husk at loade script med defer
+    header med h1 Disney sjov
+    footer med link til API
+
+    form element med:
+    * input felt med id searchInput
+    * button element med id searchButton
+
+    button til vis alle med id showAllButton
+    section element med id myApp til appen
+
+
     
 
     
