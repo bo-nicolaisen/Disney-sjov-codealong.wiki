@@ -1,4 +1,4 @@
-# kode dokumentation
+# JavaScript dokumentation
    ## globale variabler
        myPage: number: current side for vis alle funktionen
        myAppElement: indeholde dom element med id= myApp
